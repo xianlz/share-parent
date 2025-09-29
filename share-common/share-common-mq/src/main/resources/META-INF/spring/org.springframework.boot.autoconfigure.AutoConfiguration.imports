@@ -1,0 +1,3 @@
+com.share.mq.rabbit.config.RabbitMqProperties
+com.share.mq.rabbit.config.RabbitConfig
+com.share.mq.rabbit.service.RabbitMqService
